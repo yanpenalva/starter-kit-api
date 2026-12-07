@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # exact pin: bumped only with the contract export (docs/contract-release.md)
+      - dependency-name: "dedoc/scramble"
   - package-ecosystem: github-actions
     directory: /
     schedule:
